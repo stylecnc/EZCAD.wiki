@@ -4,7 +4,7 @@
 
 ## Definition
 
-EZCAD is a professional laser marking software, which requires the cooperation of a corresponding laser marking machine. The software perfectly supports TrueType fonts, single-line fonts (JSF), dot matrix fonts (DMF), and has flexible text processing, powerful compatibility and image processing functions can meet the needs of different users.
+EZCAD is a professional laser marking software, which requires the cooperation of a corresponding [laser marking machine](https://www.stylecnc.com/laser-marking-machine/). The software perfectly supports TrueType fonts, single-line fonts (JSF), dot matrix fonts (DMF), and has flexible text processing, powerful compatibility and image processing functions can meet the needs of different users.
 
 ## Installation
 
