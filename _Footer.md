@@ -1,1 +1,1 @@
-[Top Rated Laser Marking Machines](https://www.stylecnc.com/laser-marking-machine/)
+Copyright © 2003 - 2021
