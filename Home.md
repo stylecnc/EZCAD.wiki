@@ -1,1 +1,4 @@
-Welcome to the EZCAD wiki!
+EZCAD3 Laser and Galvo Control Software for Laser Marking, Etching, Engraving, Cutting, Welding.
+EZCAD3 works with DLC2 series laser controller, with the ability to control most types of lasers ([Fiber laser engraver](https://www.stylecnc.com/fiber-laser-marking-machine/), CO2 laser marking machine, UV laser marking machine, Green, YAG, Picosecond, Femtosecond) in the market, with brands like IPG, Coherent, Rofin, Raycus, Max Photonics, JPT, Reci, and Dawei.
+As for laser Galvo control, till Jan 2020, it is compatible with 2D and 3D laser Galvo with XY2-100 and SL2-100 protocol, from 16 bits to 20 bits, both analogical and digital.
+EZCAD3 inherits all the functions and features of EZCAD2 software and equipped with the most advanced software and laser control technologies. Now it is widely verified and adapted by global laser system manufacturers on their laser machines, which is with laser Galvo.
